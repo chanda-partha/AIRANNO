@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/home_page_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Home_page">
+
+    <Button
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_color"
+        android:id="@+id/immigration"
+        android:layout_width="390dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="44dp"
+        android:text="IMMIGRATION"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.508"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/check_in_a" />
+
+    <Button
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_color"
+        android:id="@+id/check_in_a"
+        android:layout_width="390dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="40dp"
+        android:text="CHECK-IN-ANNOUNCEMENT"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.508"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/final_boarding_call" />
+
+    <Button
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_color"
+        android:id="@+id/pre_boarding"
+        android:layout_width="390dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="76dp"
+        android:text="PRE-BOARDING ANNOUNCEMENT"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_color"
+        android:id="@+id/boarding_announcement"
+        android:layout_width="390dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="40dp"
+        android:text="BOARDING ANNOUNCEMENT"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pre_boarding" />
+
+    <Button
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_color"
+        android:id="@+id/final_boarding_call"
+        android:layout_width="390dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="40dp"
+        android:text="FINAL BOARDING CALL"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.508"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/boarding_announcement" />
+
+    <Button
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_color"
+        android:id="@+id/emergency_b"
+        android:layout_width="390dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="44dp"
+        android:text="EMERGENCY"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/immigration" />
+</androidx.constraintlayout.widget.ConstraintLayout>

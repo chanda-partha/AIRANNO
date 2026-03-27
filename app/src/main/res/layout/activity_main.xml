@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:backgroundTint="@color/splash_screen_background_tint"
+    android:layout_width="match_parent"
+    android:id="@+id/main"
+    android:layout_height="match_parent"
+    android:background="#181414"
+    android:gravity="center"
+    android:orientation="vertical"
+    >
+
+    <pl.droidsonroids.gif.GifImageView
+        android:layout_width="509dp"
+        android:layout_height="501dp"
+        android:src="@drawable/airplane3" />
+
+</LinearLayout>
